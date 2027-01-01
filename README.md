@@ -13,7 +13,7 @@ A full-stack Airbnb clone built with Node.js, Express, MongoDB and EJS. Users ca
 - Responsive Design
 
 ### 🛠️ Tech Stack
-- **Frontend:** EJS, Tailwind CSS / CSS
+- **Frontend:** EJS, Tailwind CSS / CSS,
 - **Backend:** Node.js, Express.js
 - **Database:** MongoDB Atlas + Mongoose
 - **File Upload:** Multer (Vercel /tmp compatible)
